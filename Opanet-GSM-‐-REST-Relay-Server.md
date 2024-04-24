@@ -24,3 +24,25 @@ The SDK enables web applications to securely establish a connection with the Opa
       </script>
     </body>
     </html> 
+
+## .Connect(address, successHandler, failureHandler) 
+Description: Establish a Raw connection with the Relay Server.  
+
+**Address** 
+Type: STRING  
+A unique number that identifies the Relay Server on a GSM Network.  
+
+**successHandler**  
+Type: Function(response)  
+A function to execute when connection is successful.
+
+**failureHandler**  
+Type: Function(response)    
+A function to execute when connection fails.    
+
+     opanet.connect('7600101',
+    x=>{console.log(x.firstName)},
+    x=>{console.log(x.message)}
+    );  
+
+
