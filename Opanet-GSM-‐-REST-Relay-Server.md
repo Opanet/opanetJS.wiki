@@ -8,7 +8,7 @@
 * Client SDKs (Javascript, C#, Nodejs, java, PHP)
 
 # Javascript SDK
-The SDK enables you to securely establish a connection with the Opanet GSM - REST Relay Server and make a RESTful request to a backend service.
+The SDK enables web applications to securely establish a connection with the Opanet GSM - REST Relay Server and make a RESTful request to a backend service without internet access.
 ## Usage 
 <!DOCTYPE html>
     <html lang="en">
