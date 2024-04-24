@@ -40,7 +40,35 @@ A function to execute when connection is successful.
 Type: Function(response)    
 A function to execute when connection fails.    
 
-     opanet.connect('7600101',
+     opanet.connect(
+    '7600101',
+    x=>{console.log(x.sessionId)},
+    x=>{console.log(x.message)}
+    );  
+
+
+## .Connect(address, privateKey, successHandler, failureHandler) 
+Description: Establish a secure (AES 256) connection with the Relay Server.  
+
+**Address** 
+Type: STRING  
+A unique number that identifies the Relay Server on a GSM Network. 
+
+**PrivateKey** 
+Type: STRING  
+Private Key on the Relay Server.  
+
+**successHandler**  
+Type: Function(response)  
+A function to execute when connection is successful.
+
+**failureHandler**  
+Type: Function(response)    
+A function to execute when connection fails.    
+
+     opanet.connect(
+    '7600101', 
+    '2946545a500b46424442150652100116',
     x=>{console.log(x.sessionId)},
     x=>{console.log(x.message)}
     );  
