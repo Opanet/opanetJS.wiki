@@ -13,8 +13,6 @@ The SDK enables web applications to securely establish a connection with the Opa
 <!DOCTYPE html>
     <html lang="en">
     <head>
-      <script type="text/javascript" src="http://localhost/Scripts/jquery-1.9.1.js"></script>
-      <script type="text/javascript" src="http://localhost/Scripts/jquery.signalR-2.2.2.min.js"></script>
       <script type="text/javascript" src="http://localhost/signalr/hubs"></script>
       <script type="text/javascript" src="http://localhost/Scripts/opanet.js"></script>
     </head>
