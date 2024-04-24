@@ -71,4 +71,28 @@ A function to execute when connection fails.
     x=>{console.log(x.message)}
     );  
 
+## .Send(httpRequest) 
+Description: Send HttpRequest via Relay Server.  
 
+**HttpRequest** 
+Type: OBJECT  
+HttpRequest Object.  
+
+**successHandler**  
+Type: Function(response)  
+A function to execute when a request is successful.
+
+**failureHandler**  
+Type: Function(response)    
+A function to execute when a request fails.    
+
+     opanet.send(
+    {
+       type:'POST',
+       url:'https://yourdomain/api',
+       data:{ myData:'This is my data' },
+       headers: { 'custome-header':'some value' }
+    },
+    x=>{console.log(x)},
+    x=>{console.log(x)}
+    );  
