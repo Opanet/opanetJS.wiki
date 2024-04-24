@@ -41,7 +41,7 @@ Type: Function(response)
 A function to execute when connection fails.    
 
      opanet.connect('7600101',
-    x=>{console.log(x.firstName)},
+    x=>{console.log(x.sessionId)},
     x=>{console.log(x.message)}
     );  
 
