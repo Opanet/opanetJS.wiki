@@ -23,7 +23,7 @@ The SDK enables web applications to securely establish a connection with the Opa
     </body>
     </html> 
 
-## .Connect(address, successHandler, failureHandler) 
+## .connect(address, successHandler, failureHandler) 
 Description: Establish a Raw connection with the Relay Server.  
 
 **Address** 
@@ -45,7 +45,7 @@ A function to execute when connection fails.
     );  
 
 
-## .Connect(address, privateKey, successHandler, failureHandler) 
+## .connect(address, privateKey, successHandler, failureHandler) 
 Description: Establish a secure (AES 256) connection with the Relay Server.  
 
 **Address** 
@@ -71,7 +71,7 @@ A function to execute when connection fails.
     x=>{console.log(x.message)}
     );  
 
-## .Send(httpRequest) 
+## .send(httpRequest) 
 Description: Send HttpRequest via Relay Server.  
 
 **HttpRequest** 
@@ -96,3 +96,21 @@ A function to execute when a request fails.
     x=>{console.log(x)},
     x=>{console.log(x)}
     );  
+
+## .close(sessionId, successHandler, failureHandler) 
+Description: close a connection to the Relay Server.  
+
+**sessionId** 
+Type: STRING  
+A session identifier.  
+
+**successHandler**  
+Type: Function(response)  
+A function to execute when the connection is closed.
+
+**failureHandler**  
+Type: Function(response)    
+A function to execute when connection fails to close.   
+
+ 
+
