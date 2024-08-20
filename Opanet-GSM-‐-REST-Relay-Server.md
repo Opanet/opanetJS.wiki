@@ -45,16 +45,16 @@ A function to execute when connection fails.
     );  
 
 
-## .connect(address, publicKey, successHandler, failureHandler) 
+## .connect(address, privateKey, successHandler, failureHandler) 
 Description: Establish a secure (AES 256) connection with the Relay Server.  
 
 **Address** 
 Type: STRING  
 A unique number that identifies the Relay Server on a GSM Network. 
 
-**PublicKey** 
+**privateKey** 
 Type: STRING  
-Public Key on the Relay Server.  
+Private Key on the Relay Server.  
 
 **successHandler**  
 Type: Function(response)  
